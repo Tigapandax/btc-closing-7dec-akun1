@@ -5,8 +5,10 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Revised after a shrink pass: firmer verb, tighter path from the
+// capitulation low to the $44,000 retest.
 const ENTRY =
-  "$44,217. After the $41,334 capitulation low, Monday short-covering should lift BTC back toward the broken $44,000 support level, where sellers from the weekend breakdown cap the close.";
+  "$44,217. After the $41,334 capitulation low, Monday short-covering lifts BTC back to the broken $44,000 support, where sellers from the weekend breakdown cap the close.";
 
 function validate(text: string): void {
   if (typeof text !== "string" || text.trim().length === 0) {
